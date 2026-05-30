@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YT Edu Filter</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="header">
+    <span class="logo">📚</span>
+    <span class="title">YT Edu Filter</span>
+    <label class="toggle">
+      <input type="checkbox" id="enabledToggle" />
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="section">
+    <label class="section-label">Always Allow (one keyword per line)</label>
+    <textarea id="allowList" placeholder="e.g. speedrun&#10;music theory"></textarea>
+  </div>
+
+  <div class="section">
+    <label class="section-label">Always Block (one keyword per line)</label>
+    <textarea id="blockList" placeholder="e.g. minecraft&#10;fortnite"></textarea>
+  </div>
+
+  <button id="saveBtn">Save &amp; Apply</button>
+  <div id="status" class="status"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
